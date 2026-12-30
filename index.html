@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Calculate your Etsy selling fees, profit margins and net earnings with SellProfit.">
+<title>SellProfit — Know Your Real Profit</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #172b3a;
+  --green: #237a55;
+  --light-green: #eaf4ee;
+  --bg: #f8faf9;
+  --border: #e6ebe8;
+  --muted: #78847e;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--navy);
+}
+
+header {
+  height: 76px;
+  background: white;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.logo span { color: var(--green); }
+
+nav { display: flex; gap: 28px; }
+
+nav a {
+  color: #65736c;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+nav a:hover { color: var(--green); }
+
+.hero {
+  text-align: center;
+  padding: 65px 20px 38px;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--light-green);
+  color: var(--green);
+  padding: 7px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 52px);
+  letter-spacing: -2px;
+  line-height: 1.13;
+  margin-bottom: 17px;
+}
+
+.hero h1 span { color: var(--green); }
+
+.hero p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 510px;
+  margin: auto;
+}
+
+main {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 15px 20px 70px;
+}
+
+.calculator {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 8px 35px rgba(20,40,30,.04);
+}
+
+.inputs { padding: 32px; }
+
+.section-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.section-desc {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 19px 15px;
+}
+
+.field label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.input-wrap {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  overflow: hidden;
+  height: 44px;
+  background: white;
+}
+
+.input-wrap:focus-within {
+  border-color: var(--green);
+}
+
+.currency {
+  padding: 0 11px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--navy);
+  min-width: 0;
+}
+
+.field.full { grid-column: 1 / -1; }
+
+.results {
+  background: #f2f7f3;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.results h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.results > p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.profit-box {
+  background: white;
+  border: 1px solid #e2ebe4;
+  border-radius: 10px;
+  padding: 23px;
+  margin-bottom: 20px;
+}
+
+.profit-box small {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.profit-value {
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: var(--green);
+  margin-top: 9px;
+  overflow-wrap: anywhere;
+}
+
+.profit-box .margin {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 0;
+  border-bottom: 1px solid #dfe8e1;
+  font-size: 13px;
+}
+
+.result-row span:first-child { color: #64736a; }
+.result-row strong { font-weight: 700; }
+
+.note {
+  margin-top: auto;
+  padding-top: 25px;
+  font-size: 11px;
+  color: #849087;
+  line-height: 1.6;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 45px;
+}
+
+.feature {
+  background: white;
+  padding: 23px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.feature h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  background: white;
+  padding: 25px 7%;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media(max-width: 700px) {
+  header { padding: 0 5%; height: 65px; }
+  nav { gap: 13px; }
+  nav a { font-size: 12px; }
+  .hero { padding: 48px 18px 30px; }
+  .calculator { grid-template-columns: 1fr; }
+  .inputs, .results { padding: 25px 20px; }
+  .fields { gap: 17px 10px; }
+  .features { grid-template-columns: 1fr; margin-top: 25px; }
+  footer { flex-direction: column; text-align: center; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Sell<span>Profit.</span></div>
+  <nav>
+    <a href="#calculator">Calculator</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="badge">FREE ETSY PROFIT CALCULATOR</div>
+  <h1>Know your profit.<br><span>Price with confidence.</span></h1>
+  <p>Stop guessing your earnings. Calculate your costs, fees and real profit before you sell.</p>
+</section>
+
+<main>
+
+<section class="calculator" id="calculator">
+
+<div class="inputs">
+  <h2 class="section-title">Your product details</h2>
+  <p class="section-desc">Enter your selling price and expenses below.</p>
+
+  <div class="fields">
+
+    <div class="field">
+      <label>Selling price</label>
+      <div class="input-wrap">
+        <span class="currency">$</span>
+        <input type="number" id="price" value="35" min="0" step="0.01">
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Shipping charged</label>
+      <div class="input-wrap">
+        <span class="currency">$</span>
+        <input type="number" id="shipping" value="5" min="0" step="0.01">
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Product cost</label>
+      <div class="input-wrap">
+        <span class="currency">$</span>
+        <input type="number" id="cost" value="10" min="0" step="0.01">
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Shipping cost</label>
+      <div class="input-wrap">
+        <span class="currency">$</span>
+        <input type="number" id="shipcost" value="4" min="0" step="0.01">
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Packaging cost</label>
+      <div class="input-wrap">
+        <span class="currency">$</span>
+        <input type="number" id="packaging" value="1" min="0" step="0.01">
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Other expenses</label>
+      <div class="input-wrap">
+        <span class="currency">$</span>
+        <input type="number" id="other" value="0" min="0" step="0.01">
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Transaction fee (%)</label>
+      <div class="input-wrap">
+        <input type="number" id="transaction" value="6.5" min="0" max="100" step="0.1">
+        <span class="currency">%</span>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Payment processing (%)</label>
+      <div class="input-wrap">
+        <input type="number" id="processing" value="3" min="0" max="100" step="0.1">
+        <span class="currency">%</span>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Listing fee</label>
+      <div class="input-wrap">
+        <span class="currency">$</span>
+        <input type="number" id="listing" value="0.20" min="0" step="0.01">
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Advertising fees (%)</label>
+      <div class="input-wrap">
+        <input type="number" id="ads" value="0" min="0" max="100" step="0.1">
+        <span class="currency">%</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<aside class="results">
+  <h2>Your estimated profit</h2>
+  <p>Results update automatically as you type.</p>
+
+  <div class="profit-box">
+    <small>NET PROFIT PER SALE</small>
+    <div class="profit-value" id="profit">$21.22</div>
+    <div class="margin" id="margin">Profit margin: 53.05%</div>
+  </div>
+
+  <div class="result-row">
+    <span>Total revenue</span>
+    <strong id="revenue">$40.00</strong>
+  </div>
+
+  <div class="result-row">
+    <span>Total Etsy fees</span>
+    <strong id="fees">$4.18</strong>
+  </div>
+
+  <div class="result-row">
+    <span>Total expenses</span>
+    <strong id="expenses">$15.00</strong>
+  </div>
+
+  <div class="result-row">
+    <span>Break-even price</span>
+    <strong id="breakeven">$11.60</strong>
+  </div>
+
+  <div class="note">
+    Estimates only. Actual Etsy fees may vary depending on your country, taxes, currency conversion and applicable seller fees.
+  </div>
+</aside>
+
+</section>
+
+<section class="features" id="about">
+
+  <div class="feature">
+    <h3>Know your real profit</h3>
+    <p>Understand how much money you actually keep after costs and fees.</p>
+  </div>
+
+  <div class="feature">
+    <h3>Transparent calculations</h3>
+    <p>See your revenue, expenses and estimated platform fees separately.</p>
+  </div>
+
+  <div class="feature">
+    <h3>Simple and free</h3>
+    <p>No account, no subscription and no complicated setup.</p>
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  <div class="logo">Sell<span>Profit.</span></div>
+  <p>© 2026 SellProfit. Built for smarter selling.</p>
+</footer>
+
+<script>
+const ids = [
+  'price','shipping','cost','shipcost','packaging',
+  'other','transaction','processing','listing','ads'
+];
+
+const get = id => Math.max(0, Number(document.getElementById(id).value) || 0);
+
+const money = value => '$' + value.toFixed(2);
+
+function calculate() {
+  const price = get('price');
+  const shipping = get('shipping');
+  const revenue = price + shipping;
+
+  const product = get('cost');
+  const shipcost = get('shipcost');
+  const packaging = get('packaging');
+  const other = get('other');
+
+  const transaction = revenue * get('transaction') / 100;
+  const processing = revenue * get('processing') / 100;
+  const listing = get('listing');
+  const ads = revenue * get('ads') / 100;
+
+  const fees = transaction + processing + listing + ads;
+  const expenses = product + shipcost + packaging + other;
+  const profit = revenue - fees - expenses;
+
+  const margin = revenue > 0 ? profit / revenue * 100 : 0;
+
+  const variableRate =
+    (get('transaction') + get('processing') + get('ads')) / 100;
+
+  const fixedFees = listing + expenses;
+  const breakEven = variableRate < 1
+    ? fixedFees / (1 - variableRate)
+    : 0;
+
+  document.getElementById('profit').textContent = money(profit);
+  document.getElementById('profit').style.color =
+    profit >= 0 ? '#237a55' : '#c44747';
+
+  document.getElementById('margin').textContent =
+    'Profit margin: ' + margin.toFixed(2) + '%';
+
+  document.getElementById('revenue').textContent = money(revenue);
+  document.getElementById('fees').textContent = money(fees);
+  document.getElementById('expenses').textContent = money(expenses);
+  document.getElementById('breakeven').textContent =
+    variableRate < 1 ? money(breakEven) : 'N/A';
+}
+
+ids.forEach(id => {
+  document.getElementById(id).addEventListener('input', calculate);
+});
+
+calculate();
+</script>
+
+</body>
+</html>
