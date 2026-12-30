@@ -1365,12 +1365,25 @@ calculate();
 
 });
 
-/* RESET */
+/* RESET CALCULATOR */
 
-document.getElementById("resetBtn").addEventListener("click",() => {
-renderTool(currentTool);
+document.getElementById("resetBtn").addEventListener("click", () => {
+
+    const config = configurations[currentTool];
+
+    config.fields.forEach(field => {
+
+        const input = document.getElementById(field[1]);
+
+        if (input) {
+            input.value = field[2];
+        }
+
+    });
+
+    calculate();
+
 });
-
 /* PDF EXPORT */
 
 document.getElementById("pdfBtn").addEventListener("click",() => {
