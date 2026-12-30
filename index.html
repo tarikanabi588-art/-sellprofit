@@ -3,34 +3,118 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SellProfit - Free Profit Calculators for Online Sellers</title>
-<meta name="description" content="Free Etsy, eBay and Amazon FBA profit calculators. Calculate marketplace fees, product costs, profit margins, break-even prices and recommended selling prices.">
-<meta name="keywords" content="Etsy profit calculator, eBay fee calculator, Amazon FBA calculator, profit margin calculator, product pricing calculator, break even calculator">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://tarikanabi588-art.github.io/-sellprofit/">
-<meta property="og:title" content="SellProfit - Know Your Real Profit">
-<meta property="og:description" content="Free calculators for online sellers. Calculate marketplace fees, margins and profits.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://tarikanabi588-art.github.io/-sellprofit/">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="SellProfit - Know Your Real Profit">
-<meta name="twitter:description" content="Free calculators for online sellers.">
+
+<title>SellProfit - Free Etsy, eBay & Amazon Profit Calculators</title>
+
+<meta name="description" content="Calculate your real selling profit with free Etsy, eBay and Amazon FBA calculators. Estimate marketplace fees, product costs, profit margins, break-even prices and selling prices.">
+
+<meta name="keywords" content="Etsy profit calculator, eBay fee calculator, Amazon FBA profit calculator, online seller calculator, profit margin calculator, selling price calculator, break even calculator, marketplace fees calculator">
+
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="SellProfit">
 <meta name="theme-color" content="#246b4b">
+
+<link rel="canonical" href="https://tarikanabi588-art.github.io/-sellprofit/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="SellProfit - Know Your Real Profit">
+<meta property="og:description" content="Free online selling calculators. Calculate marketplace fees, product costs, profit margins and break-even prices.">
+<meta property="og:url" content="https://tarikanabi588-art.github.io/-sellprofit/">
+<meta property="og:site_name" content="SellProfit">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SellProfit - Free Profit Calculators">
+<meta name="twitter:description" content="Calculate your real profit, marketplace fees and selling prices with free online tools.">
+
+<meta name="color-scheme" content="light">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
 
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@type":"WebApplication",
-  "name":"SellProfit",
-  "url":"https://tarikanabi588-art.github.io/-sellprofit/",
-  "applicationCategory":"FinanceApplication",
-  "operatingSystem":"Any",
-  "description":"Free online seller profit, fee, margin and break-even calculators.",
-  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "SellProfit",
+  "url": "https://tarikanabi588-art.github.io/-sellprofit/",
+  "description": "Free online profit calculators for Etsy, eBay, Amazon FBA and independent online sellers.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "Etsy Profit Calculator",
+    "eBay Profit Calculator",
+    "Amazon FBA Calculator",
+    "Profit Margin Calculator",
+    "Product Pricing Calculator",
+    "Break-even Calculator"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is SellProfit free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. SellProfit offers free online calculators without requiring an account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I calculate my selling profit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Subtract product costs, shipping expenses, packaging and marketplace fees from your total sales revenue to calculate your estimated net profit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is profit margin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Profit margin is the percentage of revenue remaining after expenses. Divide net profit by total revenue and multiply by 100."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a break-even selling price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The break-even selling price is the minimum amount needed to cover fixed costs and percentage-based selling fees without making a profit or loss."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are marketplace fees included?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. SellProfit includes editable marketplace fee fields for Etsy, eBay and Amazon FBA. Users should enter the rates applicable to their accounts and locations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does SellProfit store my calculations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Calculations are processed in your browser. The website does not require an account to use its calculators."
+      }
+    }
+  ]
 }
 </script>
 
 <style>
+
 :root {
 --green:#246b4b;
 --green-dark:#194b35;
@@ -76,7 +160,7 @@ color:inherit;
 }
 
 nav {
-height:72px;
+min-height:72px;
 background:#fff;
 border-bottom:1px solid var(--border);
 display:flex;
@@ -153,7 +237,7 @@ color:var(--green);
 }
 
 .hero p {
-max-width:550px;
+max-width:580px;
 margin:auto;
 font-size:15px;
 color:var(--gray);
@@ -276,6 +360,7 @@ border-color:var(--green);
 padding:0 10px;
 font-size:12px;
 color:var(--gray);
+white-space:nowrap;
 }
 
 .input-wrap input {
@@ -287,6 +372,7 @@ padding:0 10px;
 font-size:13px;
 min-width:0;
 color:var(--dark);
+background:transparent;
 }
 
 .input-wrap span+input {
@@ -354,13 +440,6 @@ color:var(--gray);
 text-align:right;
 }
 
-.result-row.total {
-border-top:1px solid var(--border);
-margin-top:7px;
-padding-top:16px;
-font-weight:800;
-}
-
 .result-break {
 background:var(--green-light);
 padding:17px;
@@ -377,6 +456,7 @@ color:var(--gray);
 .result-break strong {
 font-size:23px;
 color:var(--green);
+overflow-wrap:anywhere;
 }
 
 .actions {
@@ -432,7 +512,7 @@ margin-bottom:10px;
 .content-intro {
 color:var(--gray);
 font-size:14px;
-max-width:650px;
+max-width:700px;
 margin-bottom:28px;
 }
 
@@ -457,6 +537,70 @@ margin-bottom:8px;
 .info-card p {
 font-size:12px;
 color:var(--gray);
+}
+
+.article-grid {
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+
+.article-card {
+background:white;
+border:1px solid var(--border);
+border-radius:6px;
+padding:23px;
+}
+
+.article-card h3 {
+font-size:15px;
+margin-bottom:10px;
+}
+
+.article-card p {
+font-size:13px;
+color:var(--gray);
+margin-bottom:12px;
+}
+
+.article-card a {
+font-size:12px;
+font-weight:700;
+color:var(--green);
+}
+
+.article-card a:hover {
+text-decoration:underline;
+}
+
+.guide {
+background:white;
+border:1px solid var(--border);
+padding:28px;
+border-radius:7px;
+margin-bottom:20px;
+}
+
+.guide h3 {
+font-size:17px;
+margin:20px 0 8px;
+}
+
+.guide p {
+font-size:13px;
+color:var(--gray);
+margin-bottom:12px;
+}
+
+.guide ul {
+padding-left:22px;
+margin:10px 0 18px;
+}
+
+.guide li {
+font-size:13px;
+color:var(--gray);
+margin-bottom:7px;
 }
 
 .faq {
@@ -538,11 +682,22 @@ color:var(--gray);
 margin-bottom:12px;
 }
 
+.page-content ul {
+padding-left:22px;
+}
+
+.page-content li {
+font-size:14px;
+color:var(--gray);
+margin-bottom:8px;
+}
+
 [hidden] {
 display:none!important;
 }
 
 @media(max-width:800px) {
+
 .tools {
 grid-template-columns:repeat(3,1fr);
 }
@@ -570,9 +725,19 @@ font-size:11px;
 .info-grid {
 grid-template-columns:1fr;
 }
+
+}
+
+@media(max-width:550px) {
+
+.article-grid {
+grid-template-columns:1fr;
+}
+
 }
 
 @media(max-width:450px) {
+
 .hero {
 padding:55px 20px 40px;
 }
@@ -600,9 +765,15 @@ font-size:20px;
 .nav-links {
 gap:9px;
 }
+
+.nav-links a {
+font-size:10px;
+}
+
 }
 
 @media print {
+
 nav,footer,.hero,.tools,.section-heading,
 .panel:first-child,.actions,.content-section {
 display:none!important;
@@ -632,13 +803,16 @@ box-shadow:none;
 print-color-adjust:exact;
 -webkit-print-color-adjust:exact;
 }
+
 }
+
 </style>
 </head>
 
 <body>
 
 <nav>
+
 <a href="#" class="logo" onclick="showHome();return false">
 Sell<span>Profit</span>
 </a>
@@ -646,29 +820,32 @@ Sell<span>Profit</span>
 <div class="nav-links">
 <a href="#tools">Calculators</a>
 <a href="#about">About</a>
+<a href="#guides">Guides</a>
 <a href="#faq">FAQ</a>
 </div>
 
-<select class="currency-select" id="currency" aria-label="Currency">
+<select class="currency-select" id="currency" aria-label="Select currency">
 <option value="$">USD $</option>
 <option value="€">EUR €</option>
 <option value="£">GBP £</option>
 <option value="C$">CAD</option>
 <option value="د.م.">MAD</option>
 </select>
+
 </nav>
 
 <div id="homePage">
 
 <header class="hero">
+
 <div class="eyebrow">FREE SELLER TOOLS</div>
 
 <h1>Know your <span>real profit.</span></h1>
 
 <p>
-Understand your costs, calculate selling fees
-and make better pricing decisions.
+Understand your costs, calculate selling fees and find the right price for your products. Make better decisions with simple, free calculators.
 </p>
+
 </header>
 
 <main class="container">
@@ -707,11 +884,13 @@ and make better pricing decisions.
 </button>
 
 </div>
+
 </section>
 
 <section class="calculator">
 
 <div class="panel">
+
 <h2 id="toolTitle">Etsy Profit Calculator</h2>
 
 <p class="panel-desc" id="toolDescription">
@@ -721,31 +900,43 @@ Estimate your earnings after Etsy fees and product expenses.
 <div id="inputArea"></div>
 
 <div class="actions">
+
 <button class="action-btn" id="resetBtn" type="button">
 ↺ Reset calculator
 </button>
+
 </div>
+
 </div>
 
 <aside class="panel result-panel">
 
 <h2>Your results</h2>
+
 <p class="panel-desc">Calculations update automatically.</p>
 
 <div class="profit-box">
+
 <div class="profit-label" id="resultLabel">NET PROFIT</div>
+
 <div class="profit-value" id="mainResult">$21.20</div>
+
 <div class="profit-sub" id="resultSub">Profit margin: 53%</div>
+
 </div>
 
 <div id="breakdown"></div>
 
 <div class="result-break">
+
 <span id="secondaryLabel">Break-even selling price</span>
+
 <strong id="secondaryResult">$11.60</strong>
+
 </div>
 
 <div class="actions">
+
 <button class="action-btn primary" id="pdfBtn" type="button">
 Download / Print PDF
 </button>
@@ -753,6 +944,7 @@ Download / Print PDF
 <button class="action-btn" id="shareBtn" type="button">
 Share results
 </button>
+
 </div>
 
 <p class="disclaimer" id="disclaimer">
@@ -760,6 +952,7 @@ Results are estimates. Actual marketplace fees may vary.
 </p>
 
 </aside>
+
 </section>
 
 <section class="content-section" id="about">
@@ -767,29 +960,289 @@ Results are estimates. Actual marketplace fees may vary.
 <h2>Simple tools for better decisions.</h2>
 
 <p class="content-intro">
-SellProfit helps online sellers understand their numbers.
-Calculate expenses, compare selling prices and estimate
-the money left after each sale.
+SellProfit helps online sellers understand their numbers before listing products or making pricing decisions. Whether you sell through a marketplace or run your own store, knowing your actual costs makes a difference.
 </p>
 
 <div class="info-grid">
 
 <div class="info-card">
+
 <h3>Understand your costs</h3>
-<p>Break down product expenses, shipping and marketplace fees.</p>
+
+<p>
+Break down product expenses, shipping, packaging and marketplace fees to see where your money goes.
+</p>
+
 </div>
 
 <div class="info-card">
+
 <h3>Price with confidence</h3>
-<p>Estimate the selling price needed to reach your target margin.</p>
+
+<p>
+Estimate the selling price needed to cover expenses and reach your desired profit margin.
+</p>
+
 </div>
 
 <div class="info-card">
+
 <h3>Make informed decisions</h3>
-<p>Use clear calculations before listing or selling a product.</p>
+
+<p>
+Compare different selling prices and understand how fees affect your final earnings.
+</p>
+
 </div>
 
 </div>
+
+</section>
+
+<section class="content-section" id="guides">
+
+<h2>Seller resources and pricing guides</h2>
+
+<p class="content-intro">
+Understanding a few basic business calculations can help you manage expenses and set prices more carefully.
+</p>
+
+<div class="article-grid">
+
+<article class="article-card">
+
+<h3>How to Calculate Profit on Etsy</h3>
+
+<p>
+Learn how to account for transaction fees, payment processing, listing costs and product expenses when calculating Etsy earnings.
+</p>
+
+<a href="#etsy-guide">Read the guide →</a>
+
+</article>
+
+<article class="article-card">
+
+<h3>Understanding eBay Selling Fees</h3>
+
+<p>
+A closer look at final value fees, promoted listings and shipping expenses that can affect your eBay profit.
+</p>
+
+<a href="#ebay-guide">Read the guide →</a>
+
+</article>
+
+<article class="article-card">
+
+<h3>Amazon FBA Profit Explained</h3>
+
+<p>
+Understand how referral fees, fulfillment charges, storage and product costs affect the profitability of an Amazon product.
+</p>
+
+<a href="#amazon-guide">Read the guide →</a>
+
+</article>
+
+<article class="article-card">
+
+<h3>Profit Margin vs Markup</h3>
+
+<p>
+These two measurements are often confused. Learn the difference and how to calculate both correctly.
+</p>
+
+<a href="#margin-guide">Read the guide →</a>
+
+</article>
+
+</div>
+
+</section>
+
+<section class="content-section" id="detailed-guides">
+
+<h2>Practical guides for online sellers</h2>
+
+<p class="content-intro">
+A few useful calculations can make product pricing easier to understand. Here are the basics behind the numbers.
+</p>
+
+<article class="guide" id="etsy-guide">
+
+<h3>How to Calculate Your Etsy Profit</h3>
+
+<p>
+Selling a product for $40 does not mean you earn $40. You need to subtract the costs associated with making, listing and delivering the product.
+</p>
+
+<p>
+An Etsy profit calculation may include the following expenses:
+</p>
+
+<ul>
+<li>Product materials and production costs.</li>
+<li>Shipping and packaging expenses.</li>
+<li>Etsy transaction fees.</li>
+<li>Payment processing charges.</li>
+<li>Listing fees.</li>
+<li>Advertising fees, when applicable.</li>
+</ul>
+
+<h3>Example of an Etsy profit calculation</h3>
+
+<p>
+Imagine you sell a product for $40. Your product costs $8, shipping costs $4 and packaging costs $1. You also have $2 in other expenses.
+</p>
+
+<p>
+If your total marketplace fees are $3.40, your estimated profit is $21.60.
+</p>
+
+<p>
+The calculation is straightforward: revenue minus product costs, operating expenses and marketplace fees.
+</p>
+
+<p>
+Use the <a href="#tools" onclick="selectTool('etsy')">Etsy Profit Calculator</a> to enter your own numbers and estimate your earnings.
+</p>
+
+<p>
+Etsy fees depend on your location, payment method and other account-specific conditions. Check the official fee schedule before making pricing decisions.
+</p>
+
+</article>
+
+<article class="guide" id="ebay-guide">
+
+<h3>Understanding eBay Selling Fees</h3>
+
+<p>
+When selling on eBay, the amount you receive after a sale can be different from the original listing price. Marketplace charges and shipping expenses need to be included in your calculations.
+</p>
+
+<p>
+Common expenses include:
+</p>
+
+<ul>
+<li>Final value fees.</li>
+<li>Promoted listing fees.</li>
+<li>International selling fees, where applicable.</li>
+<li>Shipping and packaging expenses.</li>
+<li>Product acquisition costs.</li>
+<li>Fixed order fees, where applicable.</li>
+</ul>
+
+<h3>Why shipping matters</h3>
+
+<p>
+Shipping can affect both your expenses and the revenue used to calculate certain marketplace fees. If you charge a buyer for shipping, include that amount in your revenue calculation and enter your actual shipping expense separately.
+</p>
+
+<p>
+Use the <a href="#tools" onclick="selectTool('ebay')">eBay Profit Calculator</a> to estimate your earnings after these costs.
+</p>
+
+<p>
+Fee structures may vary according to product category, seller location and account conditions.
+</p>
+
+</article>
+
+<article class="guide" id="amazon-guide">
+
+<h3>How Amazon FBA Profit Works</h3>
+
+<p>
+Fulfillment by Amazon allows sellers to store products in Amazon fulfillment centers. Amazon handles parts of the storage, packaging and delivery process, but these services come with costs.
+</p>
+
+<p>
+When estimating the profitability of an FBA product, consider:
+</p>
+
+<ul>
+<li>Product purchase or manufacturing cost.</li>
+<li>Inbound shipping to fulfillment centers.</li>
+<li>Amazon referral fees.</li>
+<li>FBA fulfillment charges.</li>
+<li>Storage fees.</li>
+<li>Advertising expenses.</li>
+<li>Other applicable marketplace charges.</li>
+</ul>
+
+<h3>Estimating your FBA earnings</h3>
+
+<p>
+Start with your selling price, then subtract the product cost, inbound shipping, fulfillment fees, referral fees and other expenses.
+</p>
+
+<p>
+For example, a product selling for $30 may have $8 in product costs, $1 in inbound shipping, $4 in fulfillment charges and $4.50 in referral fees. Additional expenses will reduce the remaining profit.
+</p>
+
+<p>
+Use the <a href="#tools" onclick="selectTool('amazon')">Amazon FBA Calculator</a> to estimate the numbers for your own product.
+</p>
+
+<p>
+Actual Amazon charges depend on product dimensions, weight, category, marketplace and storage conditions.
+</p>
+
+</article>
+
+<article class="guide" id="margin-guide">
+
+<h3>Profit Margin vs. Markup: What Is the Difference?</h3>
+
+<p>
+Profit margin and markup both measure profitability, but they use different starting points.
+</p>
+
+<h3>Profit margin</h3>
+
+<p>
+Profit margin measures how much of your selling revenue remains as profit after expenses.
+</p>
+
+<p>
+Formula: Net Profit ÷ Selling Revenue × 100.
+</p>
+
+<h3>Markup</h3>
+
+<p>
+Markup measures how much profit you make compared with the original cost of a product.
+</p>
+
+<p>
+Formula: Net Profit ÷ Total Cost × 100.
+</p>
+
+<h3>Example</h3>
+
+<p>
+Suppose a product costs $40 and sells for $100, with no other expenses.
+</p>
+
+<ul>
+<li>Net profit: $60.</li>
+<li>Profit margin: 60%.</li>
+<li>Markup: 150%.</li>
+</ul>
+
+<p>
+Both figures describe the same sale, but they answer different questions. Margin helps you understand the share of revenue you keep, while markup compares profit with your costs.
+</p>
+
+<p>
+Use the <a href="#tools" onclick="selectTool('margin')">Profit Margin Calculator</a> to calculate both measurements.
+</p>
+
+</article>
+
 </section>
 
 <section class="content-section" id="faq">
@@ -797,34 +1250,39 @@ the money left after each sale.
 <h2>Frequently asked questions</h2>
 
 <p class="content-intro">
-Some useful information about our calculators.
+Answers to common questions about online selling, pricing and profit calculations.
 </p>
 
 <div class="faq">
 
 <details>
 <summary>Is SellProfit free?</summary>
-<p>Yes. The calculators are free to use and do not require an account.</p>
+<p>Yes. SellProfit provides free calculators without requiring registration or an account.</p>
 </details>
 
 <details>
-<summary>Are the results accurate?</summary>
-<p>Results are mathematical estimates based on the values and fee rates you enter. Actual marketplace charges can differ by country, category, subscription and transaction.</p>
+<summary>Are the calculator results accurate?</summary>
+<p>Results are mathematical estimates based on the values and fee rates you enter. Actual marketplace charges can differ according to country, category, subscription and transaction conditions.</p>
 </details>
 
 <details>
 <summary>Does SellProfit charge any fees?</summary>
-<p>No. SellProfit does not charge you for using the calculators.</p>
+<p>No. SellProfit does not charge users to access its calculators.</p>
 </details>
 
 <details>
 <summary>Does SellProfit save my calculations?</summary>
-<p>No. Calculations happen locally in your browser. This version does not store your entered values on a server.</p>
+<p>Calculations are processed locally in your browser. This website does not require an account to use the tools.</p>
 </details>
 
 <details>
 <summary>What is profit margin?</summary>
-<p>Profit margin is the percentage of revenue remaining after expenses, calculated by dividing net profit by revenue and multiplying by 100.</p>
+<p>Profit margin is the percentage of revenue remaining after expenses. Divide net profit by total revenue and multiply by 100.</p>
+</details>
+
+<details>
+<summary>What is the difference between profit and revenue?</summary>
+<p>Revenue is the total money generated by sales. Profit is what remains after deducting the expenses associated with those sales.</p>
 </details>
 
 <details>
@@ -834,7 +1292,7 @@ Some useful information about our calculators.
 
 <details>
 <summary>Can I change marketplace fee rates?</summary>
-<p>Yes. Fee rates and fixed fees are editable inputs. Check the latest official marketplace fee schedule for your country and product category.</p>
+<p>Yes. Fee rates and fixed charges are editable inputs. Check the latest official marketplace fee schedule for your country and product category.</p>
 </details>
 
 <details>
@@ -842,10 +1300,27 @@ Some useful information about our calculators.
 <p>Choose Download / Print PDF, then select Save as PDF in your browser's print window.</p>
 </details>
 
+<details>
+<summary>Can I use SellProfit on my phone?</summary>
+<p>Yes. The website is designed to work on desktop computers, tablets and mobile phones.</p>
+</details>
+
+<details>
+<summary>Does SellProfit work for products outside Etsy, eBay and Amazon?</summary>
+<p>Yes. The Profit Margin, Product Pricing and Break-even calculators can be used for products sold through independent online stores or other selling platforms.</p>
+</details>
+
+<details>
+<summary>Does SellProfit provide financial or tax advice?</summary>
+<p>No. SellProfit provides mathematical estimates to help sellers understand their costs and potential earnings. It does not replace professional financial, accounting or tax advice.</p>
+</details>
+
 </div>
+
 </section>
 
 </main>
+
 </div>
 
 <div id="staticPage" hidden></div>
@@ -859,10 +1334,15 @@ Sell<span>Profit</span>
 </a>
 
 <div class="footer-links">
+
 <a href="#about" onclick="showHome()">About</a>
+
 <a href="#faq" onclick="showHome()">FAQ</a>
+
 <a href="#privacy" onclick="showPage('privacy');return false">Privacy Policy</a>
+
 <a href="#terms" onclick="showPage('terms');return false">Terms</a>
+
 </div>
 
 </div>
@@ -878,11 +1358,17 @@ Sell<span>Profit</span>
 const configurations = {
 
 etsy: {
+
 title:"Etsy Profit Calculator",
+
 description:"Estimate your earnings after Etsy fees and product expenses.",
+
 label:"NET PROFIT",
+
 secondary:"Break-even selling price",
+
 fields:[
+
 ["Selling price","price",40,"$"],
 ["Shipping charged","shipping",0,"$"],
 ["Product cost","cost",8,"$"],
@@ -894,15 +1380,23 @@ fields:[
 ["Fixed processing fee","fixed",0.25,"$"],
 ["Listing fee","listing",0.20,"$"],
 ["Offsite ads fee","ads",0,"%"]
+
 ]
+
 },
 
 ebay: {
+
 title:"eBay Profit Calculator",
+
 description:"Calculate estimated eBay fees and earnings.",
+
 label:"NET PROFIT",
+
 secondary:"Break-even selling price",
+
 fields:[
+
 ["Selling price","price",50,"$"],
 ["Shipping charged","shipping",0,"$"],
 ["Product cost","cost",15,"$"],
@@ -913,15 +1407,23 @@ fields:[
 ["International fee","international",0,"%"],
 ["Fixed order fee","fixed",0.40,"$"],
 ["Promoted listing fee","ads",0,"%"]
+
 ]
+
 },
 
 amazon: {
+
 title:"Amazon FBA Calculator",
+
 description:"Estimate Amazon selling profit after referral, fulfillment and other FBA costs.",
+
 label:"NET PROFIT",
+
 secondary:"Break-even selling price",
+
 fields:[
+
 ["Selling price","price",30,"$"],
 ["Product cost","cost",8,"$"],
 ["Inbound shipping","shipcost",1,"$"],
@@ -932,55 +1434,83 @@ fields:[
 ["Storage and other FBA fees","storage",0.50,"$"],
 ["Advertising fee","ads",0,"%"],
 ["Other marketplace fees","fixed",0,"$"]
+
 ]
+
 },
 
 margin: {
+
 title:"Profit Margin Calculator",
+
 description:"Calculate net profit, profit margin and markup.",
+
 label:"NET PROFIT",
+
 secondary:"Profit markup",
+
 fields:[
+
 ["Selling price","price",100,"$"],
 ["Total product cost","cost",40,"$"],
 ["Shipping and expenses","shipcost",10,"$"],
 ["Additional costs","other",5,"$"]
+
 ]
+
 },
 
 pricing: {
+
 title:"Product Pricing Calculator",
+
 description:"Find the selling price needed to reach your target profit margin after percentage fees.",
+
 label:"RECOMMENDED PRICE",
+
 secondary:"Expected profit",
+
 fields:[
+
 ["Product cost","cost",20,"$"],
 ["Shipping and expenses","shipcost",5,"$"],
 ["Other fixed costs","other",0,"$"],
 ["Marketplace fee rate","feeRate",0,"%"],
 ["Payment fee rate","paymentRate",0,"%"],
 ["Target profit margin","margin",30,"%"]
+
 ]
+
 },
 
 break: {
+
 title:"Break-even Calculator",
+
 description:"Find the minimum selling price required to cover your costs and variable fees.",
+
 label:"BREAK-EVEN PRICE",
+
 secondary:"Profit at current price",
+
 fields:[
+
 ["Selling price","price",40,"$"],
 ["Product cost","cost",15,"$"],
 ["Shipping and expenses","shipcost",5,"$"],
 ["Fixed additional costs","fixed",2,"$"],
 ["Variable fee rate","transaction",10,"%"]
+
 ]
+
 }
 
 };
 
 let currentTool = "etsy";
+
 let currency = "$";
+
 let lastResult = null;
 
 function fieldHTML(field) {
@@ -988,14 +1518,31 @@ function fieldHTML(field) {
 const [label,id,value,symbol] = field;
 
 return `
+
 <div class="field">
+
 <label for="${id}">${label}</label>
+
 <div class="input-wrap">
+
 ${symbol !== "%" ? `<span class="currency-symbol">${currency}</span>` : ""}
-<input type="number" id="${id}" value="${value}" min="0" step="any" inputmode="decimal">
+
+<input
+type="number"
+id="${id}"
+value="${value}"
+min="0"
+step="any"
+inputmode="decimal"
+aria-label="${label}"
+>
+
 ${symbol === "%" ? "<span>%</span>" : ""}
+
 </div>
+
 </div>
+
 `;
 
 }
@@ -1007,23 +1554,35 @@ currentTool = tool;
 const config = configurations[tool];
 
 document.getElementById("toolTitle").textContent = config.title;
+
 document.getElementById("toolDescription").textContent = config.description;
+
 document.getElementById("resultLabel").textContent = config.label;
+
 document.getElementById("secondaryLabel").textContent = config.secondary;
 
 document.getElementById("inputArea").innerHTML = `
+
 <div class="group-title">Product, fees and expenses</div>
+
 <div class="fields">
+
 ${config.fields.map(fieldHTML).join("")}
+
 </div>
+
 `;
 
 document.querySelectorAll(".tool-btn").forEach(button => {
+
 button.classList.toggle("active",button.dataset.tool === tool);
+
 });
 
 document.querySelectorAll("#inputArea input").forEach(input => {
+
 input.addEventListener("input",calculate);
+
 });
 
 calculate();
@@ -1047,8 +1606,11 @@ function money(number) {
 if (!Number.isFinite(number)) number = 0;
 
 return currency + number.toLocaleString("en-US",{
+
 minimumFractionDigits:2,
+
 maximumFractionDigits:2
+
 });
 
 }
@@ -1056,7 +1618,16 @@ maximumFractionDigits:2
 function pct(number) {
 
 return Number.isFinite(number) ?
+
 number.toFixed(2) + "%" : "0.00%";
+
+}
+
+function safeBreakEven(fixed,rate) {
+
+if (rate >= 1 || rate < 0) return null;
+
+return fixed / (1-rate);
 
 }
 
@@ -1065,6 +1636,7 @@ function setResults(main,sub,secondary,rows,label) {
 document.getElementById("mainResult").textContent = money(main);
 
 document.getElementById("mainResult").style.color =
+
 main < 0 ? "#ffd1d1" : "white";
 
 document.getElementById("resultSub").textContent = sub;
@@ -1072,31 +1644,36 @@ document.getElementById("resultSub").textContent = sub;
 document.getElementById("secondaryResult").textContent = secondary;
 
 document.getElementById("resultLabel").textContent =
+
 label || configurations[currentTool].label;
 
 document.getElementById("breakdown").innerHTML =
+
 rows.map(row => `
+
 <div class="result-row">
+
 <span>${row[0]}</span>
+
 <strong>${row[1]}</strong>
+
 </div>
+
 `).join("");
 
 lastResult = {
+
 tool:configurations[currentTool].title,
+
 main:money(main),
+
 sub,
+
 secondary,
+
 rows:rows.map(row => [row[0],row[1]])
+
 };
-
-}
-
-function safeBreakEven(fixed,rate) {
-
-if (rate >= 1) return null;
-
-return fixed / (1-rate);
 
 }
 
@@ -1107,49 +1684,79 @@ const v = val;
 const revenue = v("price") + v("shipping");
 
 const baseCosts =
+
 v("cost") +
+
 v("shipcost") +
+
 v("packaging") +
+
 v("other");
 
 let profit = 0;
+
 let secondary = "";
+
 let rows = [];
+
 let sub = "";
+
 let label = configurations[currentTool].label;
 
 let disclaimer =
+
 "Estimates only. Enter the fee rates and fixed charges that apply to your account, country and category.";
 
 if (currentTool === "etsy") {
 
 const tx = revenue*v("transaction")/100;
+
 const proc = revenue*v("processing")/100 + v("fixed");
+
 const ad = revenue*v("ads")/100;
+
 const listing = v("listing");
 
 const fees = tx + proc + ad + listing;
 
 profit = revenue - baseCosts - fees;
 
+const rate =
+
+(v("transaction")+v("processing")+v("ads"))/100;
+
 const be = safeBreakEven(
+
 baseCosts + v("fixed") + listing,
-(v("transaction")+v("processing")+v("ads"))/100
+
+rate
+
 );
 
 sub = "Profit margin: " +
+
 pct(revenue ? profit/revenue*100 : 0);
 
 secondary = be === null ? "Not achievable" : money(be);
 
 rows = [
+
 ["Total revenue",money(revenue)],
+
 ["Product and other costs",money(baseCosts)],
+
 ["Transaction fee",money(tx)],
+
 ["Payment processing",money(proc)],
+
 ["Advertising fee",money(ad)],
+
 ["Listing fee",money(listing)],
-["Total fees",money(fees)]
+
+["Total fees",money(fees)],
+
+["Net profit",money(profit)]
+
 ];
 
 }
@@ -1157,6 +1764,7 @@ rows = [
 else if (currentTool === "ebay") {
 
 const rate =
+
 (v("transaction")+v("international")+v("ads"))/100;
 
 const fixed = v("fixed");
@@ -1168,18 +1776,29 @@ profit = revenue - baseCosts - fees;
 const be = safeBreakEven(baseCosts+fixed,rate);
 
 sub = "Profit margin: " +
+
 pct(revenue ? profit/revenue*100 : 0);
 
 secondary = be === null ? "Not achievable" : money(be);
 
 rows = [
+
 ["Total revenue",money(revenue)],
+
 ["Product and other costs",money(baseCosts)],
+
 ["Final value fee",money(revenue*v("transaction")/100)],
+
 ["International fee",money(revenue*v("international")/100)],
+
 ["Promoted listing fee",money(revenue*v("ads")/100)],
+
 ["Fixed order fee",money(fixed)],
-["Total fees",money(fees)]
+
+["Total fees",money(fees)],
+
+["Net profit",money(profit)]
+
 ];
 
 }
@@ -1188,38 +1807,56 @@ else if (currentTool === "amazon") {
 
 const rate = (v("transaction")+v("ads"))/100;
 
-const variable = v("price")*rate;
-
 const ful = v("fulfillment");
+
 const storage = v("storage");
+
 const fixed = v("fixed");
 
-const fees = variable+ful+storage+fixed;
+const fees =
+
+v("price")*rate+ful+storage+fixed;
 
 const amazonCosts =
+
 v("cost")+v("shipcost")+v("packaging")+v("other");
 
 profit = v("price")-amazonCosts-fees;
 
 const be = safeBreakEven(
+
 amazonCosts+ful+storage+fixed,
+
 rate
+
 );
 
 sub = "Profit margin: " +
+
 pct(v("price") ? profit/v("price")*100 : 0);
 
 secondary = be === null ? "Not achievable" : money(be);
 
 rows = [
+
 ["Selling price",money(v("price"))],
+
 ["Product and other costs",money(amazonCosts)],
+
 ["Referral fee",money(v("price")*v("transaction")/100)],
+
 ["Fulfillment fee",money(ful)],
+
 ["Storage and FBA fees",money(storage)],
+
 ["Advertising fee",money(v("price")*v("ads")/100)],
+
 ["Other marketplace fees",money(fixed)],
-["Total fees",money(fees)]
+
+["Total fees",money(fees)],
+
+["Net profit",money(profit)]
+
 ];
 
 }
@@ -1227,14 +1864,17 @@ rows = [
 else if (currentTool === "margin") {
 
 const total =
+
 v("cost")+v("shipcost")+v("other");
 
 profit = v("price")-total;
 
 const margin = v("price") ?
+
 profit/v("price")*100 : 0;
 
 const markup = total ?
+
 profit/total*100 : 0;
 
 sub = "Profit margin: "+pct(margin);
@@ -1242,11 +1882,17 @@ sub = "Profit margin: "+pct(margin);
 secondary = pct(markup);
 
 rows = [
+
 ["Selling price",money(v("price"))],
+
 ["Total costs",money(total)],
+
 ["Net profit",money(profit)],
+
 ["Profit margin",pct(margin)],
+
 ["Markup",pct(markup)]
+
 ];
 
 }
@@ -1254,9 +1900,11 @@ rows = [
 else if (currentTool === "pricing") {
 
 const costs =
+
 v("cost")+v("shipcost")+v("other");
 
 const rate =
+
 (v("feeRate")+v("paymentRate"))/100;
 
 const target = Math.min(v("margin"),99.99)/100;
@@ -1264,30 +1912,43 @@ const target = Math.min(v("margin"),99.99)/100;
 const denom = 1-rate-target;
 
 const price = denom > 0 ?
+
 costs/denom : null;
 
 profit = price === null ?
+
 0 : price-costs-(price*rate);
 
 sub = "Target margin: "+pct(target*100)+
+
 " · Percentage fees: "+pct(rate*100);
 
 secondary = price === null ?
+
 "Invalid rates" : money(profit);
 
 label = "RECOMMENDED PRICE";
 
 rows = [
+
 ["Total fixed costs",money(costs)],
+
 ["Marketplace and payment fees",pct(rate*100)],
+
 ["Target profit margin",pct(target*100)],
+
 ["Recommended selling price",price === null ? "Not achievable" : money(price)],
+
 ["Expected profit",price === null ? "—" : money(profit)]
+
 ];
 
 if (price === null) {
+
 disclaimer =
+
 "The combined fee rate and target margin must be less than 100%. Reduce one or both rates.";
+
 }
 
 }
@@ -1295,6 +1956,7 @@ disclaimer =
 else if (currentTool === "break") {
 
 const costs =
+
 v("cost")+v("shipcost")+v("fixed");
 
 const rate = v("transaction")/100;
@@ -1310,18 +1972,39 @@ secondary = money(profit);
 label = "BREAK-EVEN PRICE";
 
 rows = [
+
 ["Product, shipping and fixed costs",money(costs)],
+
 ["Variable fee rate",pct(rate*100)],
+
 ["Break-even selling price",be === null ? "Not achievable" : money(be)],
+
 ["Current selling price",money(v("price"))],
+
 ["Profit / loss at current price",money(profit)]
+
 ];
 
-setResults(be === null ? 0 : be,sub,secondary,rows,label);
+setResults(
+
+be === null ? 0 : be,
+
+sub,
+
+secondary,
+
+rows,
+
+label
+
+);
 
 document.getElementById("disclaimer").textContent =
+
 be === null ?
+
 "A 100% variable fee rate or higher means no finite break-even selling price."
+
 : disclaimer;
 
 return;
@@ -1343,13 +2026,30 @@ button.addEventListener("click",() => {
 renderTool(button.dataset.tool);
 
 document.querySelector(".calculator").scrollIntoView({
+
 behavior:"smooth",
+
 block:"start"
-});
 
 });
 
 });
+
+});
+
+function selectTool(tool) {
+
+renderTool(tool);
+
+document.querySelector(".calculator").scrollIntoView({
+
+behavior:"smooth",
+
+block:"start"
+
+});
+
+}
 
 /* CURRENCY */
 
@@ -1358,7 +2058,9 @@ document.getElementById("currency").addEventListener("change",event => {
 currency = event.target.value;
 
 document.querySelectorAll(".currency-symbol").forEach(symbol => {
+
 symbol.textContent = currency;
+
 });
 
 calculate();
@@ -1367,28 +2069,34 @@ calculate();
 
 /* RESET CALCULATOR */
 
-document.getElementById("resetBtn").addEventListener("click", () => {
+document.getElementById("resetBtn").addEventListener("click",() => {
 
-    const config = configurations[currentTool];
+const config = configurations[currentTool];
 
-    config.fields.forEach(field => {
+config.fields.forEach(field => {
 
-        const input = document.getElementById(field[1]);
+const input = document.getElementById(field[1]);
 
-        if (input) {
-            input.value = field[2];
-        }
+if (input) {
 
-    });
+input.value = field[2];
 
-    calculate();
+}
 
 });
+
+calculate();
+
+});
+
 /* PDF EXPORT */
 
 document.getElementById("pdfBtn").addEventListener("click",() => {
+
 calculate();
+
 window.print();
+
 });
 
 /* SHARE RESULTS */
@@ -1398,37 +2106,65 @@ document.getElementById("shareBtn").addEventListener("click",async() => {
 calculate();
 
 const textOut =
+
 `${lastResult.tool}
+
 ${lastResult.main}
+
 ${lastResult.sub}
+
 ${lastResult.rows.map(row => row[0]+": "+row[1]).join("\n")}
+
 Calculated with SellProfit`;
 
 if (navigator.share) {
 
 try {
+
 await navigator.share({
+
 title:"SellProfit results",
+
 text:textOut,
+
 url:location.href
+
 });
-} catch(error) {}
+
+return;
 
 }
 
-else if (navigator.clipboard) {
+catch(error) {
+
+if (error.name === "AbortError") return;
+
+}
+
+}
+
+if (navigator.clipboard && window.isSecureContext) {
 
 try {
+
 await navigator.clipboard.writeText(textOut);
+
 alert("Results copied to clipboard.");
-} catch(error) {
+
+}
+
+catch(error) {
+
 alert(textOut);
+
 }
 
 }
 
 else {
+
 alert(textOut);
+
 }
 
 });
@@ -1446,22 +2182,35 @@ content.hidden = false;
 if (page === "privacy") {
 
 content.innerHTML = `
+
 <div class="page-content">
+
 <h1>Privacy Policy</h1>
+
 <p>Last updated: December 2026</p>
 
 <h2>Information and calculator inputs</h2>
+
 <p>SellProfit does not require registration. Calculator inputs are processed in your browser and are not intentionally sent to a SellProfit server by this website.</p>
 
 <h2>Cookies and analytics</h2>
+
 <p>This version does not intentionally set analytics or advertising cookies. If third-party analytics or advertising services are added, this policy should be updated to explain their use.</p>
 
 <h2>Third-party services</h2>
+
 <p>External websites and services have their own privacy policies. SellProfit is not responsible for their practices.</p>
 
+<h2>Data security</h2>
+
+<p>Calculator information is processed locally in your browser. Avoid entering personal or confidential information into public websites.</p>
+
 <h2>Contact</h2>
+
 <p>For privacy questions, contact the website owner through the contact channel published on the website, if available.</p>
+
 </div>
+
 `;
 
 }
@@ -1469,21 +2218,35 @@ content.innerHTML = `
 else {
 
 content.innerHTML = `
+
 <div class="page-content">
+
 <h1>Terms of Use</h1>
 
+<p>Last updated: December 2026</p>
+
 <h2>Using SellProfit</h2>
+
 <p>SellProfit provides free tools to estimate selling fees, costs, pricing and potential profits.</p>
 
 <h2>Accuracy and responsibility</h2>
+
 <p>All results are estimates, not guarantees or financial, tax, legal or business advice. Marketplace fees and policies can change. You are responsible for checking the applicable official fees and deciding how to use the results.</p>
 
 <h2>External platforms</h2>
+
 <p>SellProfit is an independent tool and is not affiliated with Etsy, eBay or Amazon. Their names are used only to identify calculator types.</p>
 
 <h2>Availability and changes</h2>
+
 <p>Features, calculations and content may be updated or changed as the website develops.</p>
+
+<h2>Acceptable use</h2>
+
+<p>Users agree to use the website lawfully and not attempt to disrupt its operation.</p>
+
 </div>
+
 `;
 
 }
@@ -1491,6 +2254,8 @@ content.innerHTML = `
 window.scrollTo(0,0);
 
 }
+
+/* HOME NAVIGATION */
 
 function showHome() {
 
@@ -1502,8 +2267,13 @@ window.scrollTo(0,0);
 
 }
 
+/* CURRENT YEAR */
+
 document.getElementById("year").textContent =
+
 new Date().getFullYear();
+
+/* INITIALIZE */
 
 renderTool("etsy");
 
