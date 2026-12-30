@@ -3,23 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>SellProfit - Free Profit Calculators for Online Sellers</title>
-
-<meta name="description" content="Calculate your real selling profits with free Etsy, eBay and Amazon FBA calculators. Analyze fees, margins and product pricing.">
-
-<meta name="keywords" content="Etsy profit calculator, eBay fee calculator, Amazon FBA calculator, profit margin calculator, break even calculator">
-
+<meta name="description" content="Free Etsy, eBay and Amazon FBA profit calculators. Calculate marketplace fees, product costs, profit margins, break-even prices and recommended selling prices.">
+<meta name="keywords" content="Etsy profit calculator, eBay fee calculator, Amazon FBA calculator, profit margin calculator, product pricing calculator, break even calculator">
 <meta name="robots" content="index, follow">
-
 <link rel="canonical" href="https://tarikanabi588-art.github.io/-sellprofit/">
-
 <meta property="og:title" content="SellProfit - Know Your Real Profit">
-<meta property="og:description" content="Free calculators for online sellers. Calculate fees, margins and profits.">
+<meta property="og:description" content="Free calculators for online sellers. Calculate marketplace fees, margins and profits.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://tarikanabi588-art.github.io/-sellprofit/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SellProfit - Know Your Real Profit">
+<meta name="twitter:description" content="Free calculators for online sellers.">
+<meta name="theme-color" content="#246b4b">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"SellProfit",
+  "url":"https://tarikanabi588-art.github.io/-sellprofit/",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Any",
+  "description":"Free online seller profit, fee, margin and break-even calculators.",
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}
+}
+</script>
 
 <style>
-
 :root {
 --green:#246b4b;
 --green-dark:#194b35;
@@ -28,8 +39,9 @@
 --gray:#778078;
 --border:#e8ece8;
 --bg:#fafbf9;
---white:#ffffff;
+--white:#fff;
 --red:#bd4949;
+--shadow:0 8px 28px rgba(25,75,53,.06);
 }
 
 * {
@@ -40,6 +52,7 @@ box-sizing:border-box;
 
 html {
 scroll-behavior:smooth;
+scroll-padding-top:90px;
 }
 
 body {
@@ -62,11 +75,9 @@ text-decoration:none;
 color:inherit;
 }
 
-/* NAVIGATION */
-
 nav {
 height:72px;
-background:white;
+background:#fff;
 border-bottom:1px solid var(--border);
 display:flex;
 align-items:center;
@@ -75,12 +86,14 @@ padding:0 8%;
 position:sticky;
 top:0;
 z-index:20;
+gap:18px;
 }
 
 .logo {
 font-size:23px;
 font-weight:800;
 letter-spacing:-1.2px;
+white-space:nowrap;
 }
 
 .logo span {
@@ -98,7 +111,8 @@ font-size:13px;
 color:var(--gray);
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.footer-links a:hover {
 color:var(--green);
 }
 
@@ -109,8 +123,6 @@ padding:8px;
 border-radius:5px;
 color:var(--dark);
 }
-
-/* HERO */
 
 .hero {
 text-align:center;
@@ -141,13 +153,11 @@ color:var(--green);
 }
 
 .hero p {
-max-width:520px;
+max-width:550px;
 margin:auto;
 font-size:15px;
 color:var(--gray);
 }
-
-/* MAIN */
 
 .container {
 max-width:1100px;
@@ -169,8 +179,6 @@ font-size:13px;
 color:var(--gray);
 margin-top:4px;
 }
-
-/* TOOL SELECTOR */
 
 .tools {
 display:grid;
@@ -210,8 +218,6 @@ margin-bottom:5px;
 color:var(--green);
 }
 
-/* CALCULATOR */
-
 .calculator {
 display:grid;
 grid-template-columns:1.1fr .9fr;
@@ -225,6 +231,7 @@ background:white;
 border:1px solid var(--border);
 border-radius:7px;
 padding:28px;
+box-shadow:var(--shadow);
 }
 
 .panel h2 {
@@ -282,7 +289,7 @@ min-width:0;
 color:var(--dark);
 }
 
-.input-wrap span + input {
+.input-wrap span+input {
 padding-left:0;
 }
 
@@ -372,14 +379,45 @@ font-size:23px;
 color:var(--green);
 }
 
+.actions {
+display:flex;
+gap:9px;
+flex-wrap:wrap;
+margin-top:18px;
+}
+
+.action-btn {
+border:1px solid var(--border);
+background:#fff;
+color:var(--dark);
+padding:9px 13px;
+border-radius:5px;
+font-size:12px;
+font-weight:650;
+}
+
+.action-btn.primary {
+background:var(--green);
+border-color:var(--green);
+color:#fff;
+}
+
+.action-btn:hover {
+border-color:var(--green);
+color:var(--green);
+}
+
+.action-btn.primary:hover {
+background:var(--green-dark);
+color:#fff;
+}
+
 .disclaimer {
 font-size:10px;
 color:var(--gray);
 margin-top:20px;
 line-height:1.7;
 }
-
-/* CONTENT */
 
 .content-section {
 margin-bottom:80px;
@@ -421,8 +459,6 @@ font-size:12px;
 color:var(--gray);
 }
 
-/* FAQ */
-
 .faq {
 border-top:1px solid var(--border);
 }
@@ -444,8 +480,6 @@ color:var(--gray);
 margin-top:12px;
 max-width:750px;
 }
-
-/* FOOTER */
 
 footer {
 border-top:1px solid var(--border);
@@ -482,8 +516,6 @@ font-size:11px;
 color:var(--gray);
 }
 
-/* PAGES */
-
 .page-content {
 max-width:800px;
 margin:65px auto 100px;
@@ -506,10 +538,11 @@ color:var(--gray);
 margin-bottom:12px;
 }
 
-/* MOBILE */
+[hidden] {
+display:none!important;
+}
 
 @media(max-width:800px) {
-
 .tools {
 grid-template-columns:repeat(3,1fr);
 }
@@ -537,11 +570,9 @@ font-size:11px;
 .info-grid {
 grid-template-columns:1fr;
 }
-
 }
 
 @media(max-width:450px) {
-
 .hero {
 padding:55px 20px 40px;
 }
@@ -559,18 +590,55 @@ padding:20px;
 }
 
 .currency-select {
-max-width:75px;
+max-width:85px;
 }
 
+.logo {
+font-size:20px;
 }
 
+.nav-links {
+gap:9px;
+}
+}
+
+@media print {
+nav,footer,.hero,.tools,.section-heading,
+.panel:first-child,.actions,.content-section {
+display:none!important;
+}
+
+body {
+background:#fff;
+}
+
+.container {
+max-width:100%;
+padding:0;
+}
+
+.calculator {
+display:block;
+margin:0;
+}
+
+.result-panel {
+position:static;
+border:0;
+box-shadow:none;
+}
+
+.profit-box {
+print-color-adjust:exact;
+-webkit-print-color-adjust:exact;
+}
+}
 </style>
 </head>
 
 <body>
 
 <nav>
-
 <a href="#" class="logo" onclick="showHome();return false">
 Sell<span>Profit</span>
 </a>
@@ -588,13 +656,11 @@ Sell<span>Profit</span>
 <option value="C$">CAD</option>
 <option value="د.م.">MAD</option>
 </select>
-
 </nav>
 
 <div id="homePage">
 
 <header class="hero">
-
 <div class="eyebrow">FREE SELLER TOOLS</div>
 
 <h1>Know your <span>real profit.</span></h1>
@@ -603,7 +669,6 @@ Sell<span>Profit</span>
 Understand your costs, calculate selling fees
 and make better pricing decisions.
 </p>
-
 </header>
 
 <main class="container">
@@ -618,43 +683,35 @@ and make better pricing decisions.
 <div class="tools">
 
 <button class="tool-btn active" data-tool="etsy">
-<span class="tool-number">01</span>
-Etsy
+<span class="tool-number">01</span>Etsy
 </button>
 
 <button class="tool-btn" data-tool="ebay">
-<span class="tool-number">02</span>
-eBay
+<span class="tool-number">02</span>eBay
 </button>
 
 <button class="tool-btn" data-tool="amazon">
-<span class="tool-number">03</span>
-Amazon FBA
+<span class="tool-number">03</span>Amazon FBA
 </button>
 
 <button class="tool-btn" data-tool="margin">
-<span class="tool-number">04</span>
-Profit Margin
+<span class="tool-number">04</span>Profit Margin
 </button>
 
 <button class="tool-btn" data-tool="pricing">
-<span class="tool-number">05</span>
-Product Pricing
+<span class="tool-number">05</span>Product Pricing
 </button>
 
 <button class="tool-btn" data-tool="break">
-<span class="tool-number">06</span>
-Break-even
+<span class="tool-number">06</span>Break-even
 </button>
 
 </div>
-
 </section>
 
 <section class="calculator">
 
 <div class="panel">
-
 <h2 id="toolTitle">Etsy Profit Calculator</h2>
 
 <p class="panel-desc" id="toolDescription">
@@ -663,38 +720,46 @@ Estimate your earnings after Etsy fees and product expenses.
 
 <div id="inputArea"></div>
 
+<div class="actions">
+<button class="action-btn" id="resetBtn" type="button">
+↺ Reset calculator
+</button>
+</div>
 </div>
 
 <aside class="panel result-panel">
 
 <h2>Your results</h2>
-
 <p class="panel-desc">Calculations update automatically.</p>
 
 <div class="profit-box">
-
 <div class="profit-label" id="resultLabel">NET PROFIT</div>
-
 <div class="profit-value" id="mainResult">$21.20</div>
-
 <div class="profit-sub" id="resultSub">Profit margin: 53%</div>
-
 </div>
 
 <div id="breakdown"></div>
 
 <div class="result-break">
-<span id="secondaryLabel">Break-even price</span>
+<span id="secondaryLabel">Break-even selling price</span>
 <strong id="secondaryResult">$11.60</strong>
 </div>
 
+<div class="actions">
+<button class="action-btn primary" id="pdfBtn" type="button">
+Download / Print PDF
+</button>
+
+<button class="action-btn" id="shareBtn" type="button">
+Share results
+</button>
+</div>
+
 <p class="disclaimer" id="disclaimer">
-Results are estimates. Actual marketplace fees may vary
-depending on your location, category and seller account.
+Results are estimates. Actual marketplace fees may vary.
 </p>
 
 </aside>
-
 </section>
 
 <section class="content-section" id="about">
@@ -725,7 +790,6 @@ the money left after each sale.
 </div>
 
 </div>
-
 </section>
 
 <section class="content-section" id="faq">
@@ -745,7 +809,7 @@ Some useful information about our calculators.
 
 <details>
 <summary>Are the results accurate?</summary>
-<p>Results are mathematical estimates based on the values and fee rates you enter. Actual marketplace charges can differ.</p>
+<p>Results are mathematical estimates based on the values and fee rates you enter. Actual marketplace charges can differ by country, category, subscription and transaction.</p>
 </details>
 
 <details>
@@ -755,25 +819,33 @@ Some useful information about our calculators.
 
 <details>
 <summary>Does SellProfit save my calculations?</summary>
-<p>No. Calculations happen locally in your browser. The current version does not store your entered values.</p>
+<p>No. Calculations happen locally in your browser. This version does not store your entered values on a server.</p>
 </details>
 
 <details>
 <summary>What is profit margin?</summary>
-<p>Profit margin is the percentage of revenue remaining after expenses, calculated by dividing net profit by total revenue.</p>
+<p>Profit margin is the percentage of revenue remaining after expenses, calculated by dividing net profit by revenue and multiplying by 100.</p>
 </details>
 
 <details>
 <summary>What is a break-even point?</summary>
-<p>It is the sales level at which revenue covers all included costs without generating a profit or loss.</p>
+<p>It is the selling price or sales level at which revenue covers the costs included in the calculation without generating a profit or loss.</p>
+</details>
+
+<details>
+<summary>Can I change marketplace fee rates?</summary>
+<p>Yes. Fee rates and fixed fees are editable inputs. Check the latest official marketplace fee schedule for your country and product category.</p>
+</details>
+
+<details>
+<summary>How do I save my results as a PDF?</summary>
+<p>Choose Download / Print PDF, then select Save as PDF in your browser's print window.</p>
 </details>
 
 </div>
-
 </section>
 
 </main>
-
 </div>
 
 <div id="staticPage" hidden></div>
@@ -787,8 +859,8 @@ Sell<span>Profit</span>
 </a>
 
 <div class="footer-links">
-<a href="#about">About</a>
-<a href="#faq">FAQ</a>
+<a href="#about" onclick="showHome()">About</a>
+<a href="#faq" onclick="showHome()">FAQ</a>
 <a href="#privacy" onclick="showPage('privacy');return false">Privacy Policy</a>
 <a href="#terms" onclick="showPage('terms');return false">Terms</a>
 </div>
@@ -796,14 +868,12 @@ Sell<span>Profit</span>
 </div>
 
 <div class="footer-bottom">
-© 2026 SellProfit. All rights reserved.
+© <span id="year"></span> SellProfit. All rights reserved.
 </div>
 
 </footer>
 
 <script>
-
-/* CALCULATOR CONFIGURATION */
 
 const configurations = {
 
@@ -823,13 +893,13 @@ fields:[
 ["Payment processing fee","processing",3,"%"],
 ["Fixed processing fee","fixed",0.25,"$"],
 ["Listing fee","listing",0.20,"$"],
-["Advertising fee","ads",0,"%"]
+["Offsite ads fee","ads",0,"%"]
 ]
 },
 
 ebay: {
 title:"eBay Profit Calculator",
-description:"Calculate your estimated eBay fees and earnings.",
+description:"Calculate estimated eBay fees and earnings.",
 label:"NET PROFIT",
 secondary:"Break-even selling price",
 fields:[
@@ -848,7 +918,7 @@ fields:[
 
 amazon: {
 title:"Amazon FBA Calculator",
-description:"Estimate your Amazon selling profit after referral and fulfillment fees.",
+description:"Estimate Amazon selling profit after referral, fulfillment and other FBA costs.",
 label:"NET PROFIT",
 secondary:"Break-even selling price",
 fields:[
@@ -867,7 +937,7 @@ fields:[
 
 margin: {
 title:"Profit Margin Calculator",
-description:"Calculate your profit, markup and profit margin.",
+description:"Calculate net profit, profit margin and markup.",
 label:"NET PROFIT",
 secondary:"Profit markup",
 fields:[
@@ -880,20 +950,22 @@ fields:[
 
 pricing: {
 title:"Product Pricing Calculator",
-description:"Find the selling price needed to achieve your target profit margin.",
+description:"Find the selling price needed to reach your target profit margin after percentage fees.",
 label:"RECOMMENDED PRICE",
 secondary:"Expected profit",
 fields:[
 ["Product cost","cost",20,"$"],
 ["Shipping and expenses","shipcost",5,"$"],
-["Other costs","other",0,"$"],
+["Other fixed costs","other",0,"$"],
+["Marketplace fee rate","feeRate",0,"%"],
+["Payment fee rate","paymentRate",0,"%"],
 ["Target profit margin","margin",30,"%"]
 ]
 },
 
 break: {
 title:"Break-even Calculator",
-description:"Find the minimum selling price required to cover your costs.",
+description:"Find the minimum selling price required to cover your costs and variable fees.",
 label:"BREAK-EVEN PRICE",
 secondary:"Profit at current price",
 fields:[
@@ -909,6 +981,7 @@ fields:[
 
 let currentTool = "etsy";
 let currency = "$";
+let lastResult = null;
 
 function fieldHTML(field) {
 
@@ -919,14 +992,7 @@ return `
 <label for="${id}">${label}</label>
 <div class="input-wrap">
 ${symbol !== "%" ? `<span class="currency-symbol">${currency}</span>` : ""}
-<input
-type="number"
-id="${id}"
-value="${value}"
-min="0"
-step="any"
-inputmode="decimal"
->
+<input type="number" id="${id}" value="${value}" min="0" step="any" inputmode="decimal">
 ${symbol === "%" ? "<span>%</span>" : ""}
 </div>
 </div>
@@ -941,15 +1007,12 @@ currentTool = tool;
 const config = configurations[tool];
 
 document.getElementById("toolTitle").textContent = config.title;
-
 document.getElementById("toolDescription").textContent = config.description;
-
 document.getElementById("resultLabel").textContent = config.label;
-
 document.getElementById("secondaryLabel").textContent = config.secondary;
 
 document.getElementById("inputArea").innerHTML = `
-<div class="group-title">Product and expenses</div>
+<div class="group-title">Product, fees and expenses</div>
 <div class="fields">
 ${config.fields.map(fieldHTML).join("")}
 </div>
@@ -981,6 +1044,8 @@ return Number.isFinite(number) && number > 0 ? number : 0;
 
 function money(number) {
 
+if (!Number.isFinite(number)) number = 0;
+
 return currency + number.toLocaleString("en-US",{
 minimumFractionDigits:2,
 maximumFractionDigits:2
@@ -988,7 +1053,14 @@ maximumFractionDigits:2
 
 }
 
-function setResults(main,sub,secondary,rows) {
+function pct(number) {
+
+return Number.isFinite(number) ?
+number.toFixed(2) + "%" : "0.00%";
+
+}
+
+function setResults(main,sub,secondary,rows,label) {
 
 document.getElementById("mainResult").textContent = money(main);
 
@@ -999,6 +1071,9 @@ document.getElementById("resultSub").textContent = sub;
 
 document.getElementById("secondaryResult").textContent = secondary;
 
+document.getElementById("resultLabel").textContent =
+label || configurations[currentTool].label;
+
 document.getElementById("breakdown").innerHTML =
 rows.map(row => `
 <div class="result-row">
@@ -1006,6 +1081,22 @@ rows.map(row => `
 <strong>${row[1]}</strong>
 </div>
 `).join("");
+
+lastResult = {
+tool:configurations[currentTool].title,
+main:money(main),
+sub,
+secondary,
+rows:rows.map(row => [row[0],row[1]])
+};
+
+}
+
+function safeBreakEven(fixed,rate) {
+
+if (rate >= 1) return null;
+
+return fixed / (1-rate);
 
 }
 
@@ -1015,53 +1106,49 @@ const v = val;
 
 const revenue = v("price") + v("shipping");
 
-const costs =
+const baseCosts =
 v("cost") +
 v("shipcost") +
 v("packaging") +
 v("other");
 
-const transaction = v("transaction") / 100;
-const processing = v("processing") / 100;
-const ads = v("ads") / 100;
-
 let profit = 0;
-let secondary = 0;
+let secondary = "";
 let rows = [];
 let sub = "";
+let label = configurations[currentTool].label;
+
+let disclaimer =
+"Estimates only. Enter the fee rates and fixed charges that apply to your account, country and category.";
 
 if (currentTool === "etsy") {
 
-const transactionFee = revenue * transaction;
-const processingFee = revenue * processing + v("fixed");
-const adsFee = revenue * ads;
+const tx = revenue*v("transaction")/100;
+const proc = revenue*v("processing")/100 + v("fixed");
+const ad = revenue*v("ads")/100;
+const listing = v("listing");
 
-const fees =
-transactionFee +
-processingFee +
-adsFee +
-v("listing");
+const fees = tx + proc + ad + listing;
 
-profit = revenue - costs - fees;
+profit = revenue - baseCosts - fees;
 
-const breakEven = (costs + v("listing") + v("fixed")) /
-(1 - transaction - processing - ads);
-
-const margin = revenue > 0 ? profit / revenue * 100 : 0;
-
-sub = "Profit margin: " + margin.toFixed(2) + "%";
-
-secondary = money(
-Number.isFinite(breakEven) ? breakEven : 0
+const be = safeBreakEven(
+baseCosts + v("fixed") + listing,
+(v("transaction")+v("processing")+v("ads"))/100
 );
+
+sub = "Profit margin: " +
+pct(revenue ? profit/revenue*100 : 0);
+
+secondary = be === null ? "Not achievable" : money(be);
 
 rows = [
 ["Total revenue",money(revenue)],
-["Product expenses",money(costs)],
-["Transaction fee",money(transactionFee)],
-["Payment processing",money(processingFee)],
-["Advertising fee",money(adsFee)],
-["Listing fee",money(v("listing"))],
+["Product and other costs",money(baseCosts)],
+["Transaction fee",money(tx)],
+["Payment processing",money(proc)],
+["Advertising fee",money(ad)],
+["Listing fee",money(listing)],
 ["Total fees",money(fees)]
 ];
 
@@ -1069,31 +1156,29 @@ rows = [
 
 else if (currentTool === "ebay") {
 
-const fees =
-revenue * (transaction + v("international")/100 + ads)
-+ v("fixed");
+const rate =
+(v("transaction")+v("international")+v("ads"))/100;
 
-profit = revenue - costs - fees;
+const fixed = v("fixed");
 
-const breakEven =
-(costs + v("fixed")) /
-(1 - transaction - v("international")/100 - ads);
+const fees = revenue*rate + fixed;
 
-const margin = revenue > 0 ? profit / revenue * 100 : 0;
+profit = revenue - baseCosts - fees;
 
-sub = "Profit margin: " + margin.toFixed(2) + "%";
+const be = safeBreakEven(baseCosts+fixed,rate);
 
-secondary = money(
-Number.isFinite(breakEven) ? breakEven : 0
-);
+sub = "Profit margin: " +
+pct(revenue ? profit/revenue*100 : 0);
+
+secondary = be === null ? "Not achievable" : money(be);
 
 rows = [
 ["Total revenue",money(revenue)],
-["Product expenses",money(costs)],
-["Final value fee",money(revenue*transaction)],
+["Product and other costs",money(baseCosts)],
+["Final value fee",money(revenue*v("transaction")/100)],
 ["International fee",money(revenue*v("international")/100)],
-["Promoted listing",money(revenue*ads)],
-["Fixed order fee",money(v("fixed"))],
+["Promoted listing fee",money(revenue*v("ads")/100)],
+["Fixed order fee",money(fixed)],
 ["Total fees",money(fees)]
 ];
 
@@ -1101,37 +1186,39 @@ rows = [
 
 else if (currentTool === "amazon") {
 
-const referral = v("price") * transaction;
-const advertising = v("price") * ads;
+const rate = (v("transaction")+v("ads"))/100;
 
-const fees =
-referral +
-advertising +
-v("fulfillment") +
-v("storage") +
-v("fixed");
+const variable = v("price")*rate;
 
-profit = v("price") - costs - fees;
+const ful = v("fulfillment");
+const storage = v("storage");
+const fixed = v("fixed");
 
-const breakEven = (costs + v("fulfillment") + v("storage") + v("fixed")) /
-(1 - transaction - ads);
+const fees = variable+ful+storage+fixed;
 
-const margin = v("price") > 0 ? profit / v("price") * 100 : 0;
+const amazonCosts =
+v("cost")+v("shipcost")+v("packaging")+v("other");
 
-sub = "Profit margin: " + margin.toFixed(2) + "%";
+profit = v("price")-amazonCosts-fees;
 
-secondary = money(
-Number.isFinite(breakEven) ? breakEven : 0
+const be = safeBreakEven(
+amazonCosts+ful+storage+fixed,
+rate
 );
+
+sub = "Profit margin: " +
+pct(v("price") ? profit/v("price")*100 : 0);
+
+secondary = be === null ? "Not achievable" : money(be);
 
 rows = [
 ["Selling price",money(v("price"))],
-["Product expenses",money(costs)],
-["Referral fee",money(referral)],
-["Fulfillment fee",money(v("fulfillment"))],
-["Storage and FBA fees",money(v("storage"))],
-["Advertising fee",money(advertising)],
-["Other fees",money(v("fixed"))],
+["Product and other costs",money(amazonCosts)],
+["Referral fee",money(v("price")*v("transaction")/100)],
+["Fulfillment fee",money(ful)],
+["Storage and FBA fees",money(storage)],
+["Advertising fee",money(v("price")*v("ads")/100)],
+["Other marketplace fees",money(fixed)],
 ["Total fees",money(fees)]
 ];
 
@@ -1139,95 +1226,111 @@ rows = [
 
 else if (currentTool === "margin") {
 
-const totalCost = v("cost") + v("shipcost") + v("other");
+const total =
+v("cost")+v("shipcost")+v("other");
 
-profit = v("price") - totalCost;
+profit = v("price")-total;
 
-const margin = v("price") > 0 ?
-profit / v("price") * 100 : 0;
+const margin = v("price") ?
+profit/v("price")*100 : 0;
 
-const markup = totalCost > 0 ?
-profit / totalCost * 100 : 0;
+const markup = total ?
+profit/total*100 : 0;
 
-sub = "Profit margin: " + margin.toFixed(2) + "%";
+sub = "Profit margin: "+pct(margin);
 
-secondary = markup.toFixed(2) + "%";
+secondary = pct(markup);
 
 rows = [
 ["Selling price",money(v("price"))],
-["Total costs",money(totalCost)],
+["Total costs",money(total)],
 ["Net profit",money(profit)],
-["Profit margin",margin.toFixed(2)+"%"]
+["Profit margin",pct(margin)],
+["Markup",pct(markup)]
 ];
 
 }
 
 else if (currentTool === "pricing") {
 
-const totalCost = v("cost") + v("shipcost") + v("other");
+const costs =
+v("cost")+v("shipcost")+v("other");
 
-const target = Math.min(v("margin"),99.99) / 100;
+const rate =
+(v("feeRate")+v("paymentRate"))/100;
 
-const price = target < 1 ?
-totalCost / (1-target) : 0;
+const target = Math.min(v("margin"),99.99)/100;
 
-profit = price - totalCost;
+const denom = 1-rate-target;
 
-sub = "Target margin: " + (target*100).toFixed(2) + "%";
+const price = denom > 0 ?
+costs/denom : null;
 
-secondary = money(profit);
+profit = price === null ?
+0 : price-costs-(price*rate);
+
+sub = "Target margin: "+pct(target*100)+
+" · Percentage fees: "+pct(rate*100);
+
+secondary = price === null ?
+"Invalid rates" : money(profit);
+
+label = "RECOMMENDED PRICE";
 
 rows = [
-["Total product costs",money(totalCost)],
-["Target margin",(target*100).toFixed(2)+"%"],
-["Recommended price",money(price)],
-["Expected profit",money(profit)]
+["Total fixed costs",money(costs)],
+["Marketplace and payment fees",pct(rate*100)],
+["Target profit margin",pct(target*100)],
+["Recommended selling price",price === null ? "Not achievable" : money(price)],
+["Expected profit",price === null ? "—" : money(profit)]
 ];
+
+if (price === null) {
+disclaimer =
+"The combined fee rate and target margin must be less than 100%. Reduce one or both rates.";
+}
 
 }
 
 else if (currentTool === "break") {
 
-const totalCosts =
-v("cost") +
-v("shipcost") +
-v("fixed");
+const costs =
+v("cost")+v("shipcost")+v("fixed");
 
-const rate = transaction;
+const rate = v("transaction")/100;
 
-const breakEven = rate < 1 ?
-totalCosts / (1-rate) : 0;
+const be = safeBreakEven(costs,rate);
 
-profit = v("price") - totalCosts - v("price")*rate;
+profit = v("price")-costs-v("price")*rate;
 
-sub = "Current selling price: " + money(v("price"));
+sub = "Current selling price: "+money(v("price"));
 
 secondary = money(profit);
 
+label = "BREAK-EVEN PRICE";
+
 rows = [
-["Product and shipping costs",money(totalCosts)],
-["Variable fee rate",(rate*100).toFixed(2)+"%"],
-["Break-even price",money(breakEven)],
-["Current selling price",money(v("price"))]
+["Product, shipping and fixed costs",money(costs)],
+["Variable fee rate",pct(rate*100)],
+["Break-even selling price",be === null ? "Not achievable" : money(be)],
+["Current selling price",money(v("price"))],
+["Profit / loss at current price",money(profit)]
 ];
 
-document.getElementById("resultLabel").textContent = "BREAK-EVEN PRICE";
-
-setResults(breakEven,sub,secondary,rows);
+setResults(be === null ? 0 : be,sub,secondary,rows,label);
 
 document.getElementById("disclaimer").textContent =
-"Estimate based on the fixed costs and variable fee rate you enter.";
+be === null ?
+"A 100% variable fee rate or higher means no finite break-even selling price."
+: disclaimer;
 
 return;
 
 }
 
-setResults(profit,sub,secondary,rows);
+setResults(profit,sub,secondary,rows,label);
 
-document.getElementById("disclaimer").textContent =
-currentTool === "etsy" || currentTool === "ebay" || currentTool === "amazon"
-? "Estimates only. Marketplace fees vary by country, category, account and transaction. Enter the applicable rates and fees for your situation."
-: "Results are mathematical estimates based on the values you enter.";
+document.getElementById("disclaimer").textContent = disclaimer;
 
 }
 
@@ -1262,14 +1365,69 @@ calculate();
 
 });
 
+/* RESET */
+
+document.getElementById("resetBtn").addEventListener("click",() => {
+renderTool(currentTool);
+});
+
+/* PDF EXPORT */
+
+document.getElementById("pdfBtn").addEventListener("click",() => {
+calculate();
+window.print();
+});
+
+/* SHARE RESULTS */
+
+document.getElementById("shareBtn").addEventListener("click",async() => {
+
+calculate();
+
+const textOut =
+`${lastResult.tool}
+${lastResult.main}
+${lastResult.sub}
+${lastResult.rows.map(row => row[0]+": "+row[1]).join("\n")}
+Calculated with SellProfit`;
+
+if (navigator.share) {
+
+try {
+await navigator.share({
+title:"SellProfit results",
+text:textOut,
+url:location.href
+});
+} catch(error) {}
+
+}
+
+else if (navigator.clipboard) {
+
+try {
+await navigator.clipboard.writeText(textOut);
+alert("Results copied to clipboard.");
+} catch(error) {
+alert(textOut);
+}
+
+}
+
+else {
+alert(textOut);
+}
+
+});
+
 /* STATIC PAGES */
 
 function showPage(page) {
 
 const content = document.getElementById("staticPage");
-const home = document.getElementById("homePage");
 
-home.hidden = true;
+document.getElementById("homePage").hidden = true;
+
 content.hidden = false;
 
 if (page === "privacy") {
@@ -1279,17 +1437,17 @@ content.innerHTML = `
 <h1>Privacy Policy</h1>
 <p>Last updated: December 2026</p>
 
-<h2>Information we collect</h2>
-<p>The current version of SellProfit does not require registration. Calculator inputs are processed locally in your browser and are not intentionally sent to our servers.</p>
+<h2>Information and calculator inputs</h2>
+<p>SellProfit does not require registration. Calculator inputs are processed in your browser and are not intentionally sent to a SellProfit server by this website.</p>
 
 <h2>Cookies and analytics</h2>
-<p>This version does not intentionally use analytics or advertising cookies. If third-party analytics or advertising services are added in the future, this policy will be updated.</p>
+<p>This version does not intentionally set analytics or advertising cookies. If third-party analytics or advertising services are added, this policy should be updated to explain their use.</p>
 
 <h2>Third-party services</h2>
-<p>External services may have their own privacy policies and practices.</p>
+<p>External websites and services have their own privacy policies. SellProfit is not responsible for their practices.</p>
 
 <h2>Contact</h2>
-<p>For privacy questions, use the contact information provided by the website owner when available.</p>
+<p>For privacy questions, contact the website owner through the contact channel published on the website, if available.</p>
 </div>
 `;
 
@@ -1302,16 +1460,16 @@ content.innerHTML = `
 <h1>Terms of Use</h1>
 
 <h2>Using SellProfit</h2>
-<p>SellProfit provides free tools to estimate selling fees, costs and potential profits.</p>
+<p>SellProfit provides free tools to estimate selling fees, costs, pricing and potential profits.</p>
 
-<h2>Accuracy</h2>
-<p>All results are estimates and should not be treated as guaranteed financial outcomes. Users are responsible for checking the applicable marketplace fees.</p>
+<h2>Accuracy and responsibility</h2>
+<p>All results are estimates, not guarantees or financial, tax, legal or business advice. Marketplace fees and policies can change. You are responsible for checking the applicable official fees and deciding how to use the results.</p>
 
 <h2>External platforms</h2>
-<p>SellProfit is an independent tool and is not affiliated with Etsy, eBay or Amazon.</p>
+<p>SellProfit is an independent tool and is not affiliated with Etsy, eBay or Amazon. Their names are used only to identify calculator types.</p>
 
-<h2>Changes</h2>
-<p>Features and calculations may be updated as the website develops.</p>
+<h2>Availability and changes</h2>
+<p>Features, calculations and content may be updated or changed as the website develops.</p>
 </div>
 `;
 
@@ -1324,11 +1482,15 @@ window.scrollTo(0,0);
 function showHome() {
 
 document.getElementById("homePage").hidden = false;
+
 document.getElementById("staticPage").hidden = true;
 
 window.scrollTo(0,0);
 
 }
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
 
 renderTool("etsy");
 
