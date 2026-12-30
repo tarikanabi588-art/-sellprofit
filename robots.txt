@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tarikanabi588-art.github.io/-sellprofit/sitemap.xml
